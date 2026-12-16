@@ -11,7 +11,7 @@ DOMAIN = "conso_linky"
 CONF_PRM = "prm"
 
 # Keep in sync with manifest.json.
-VERSION = "0.1.0"
+VERSION = "0.1.1"
 USER_AGENT = f"ha-conso-linky/{VERSION} (+https://github.com/baptiste-mnh/ha-conso-linky)"
 
 CURVE = "courbe_de_charge_consommation"
