@@ -1,0 +1,66 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Conso Linky",
+        "description": "Saisissez le token généré sur [{conso_url}]({conso_url}). Il contient votre numéro de PRM.",
+        "data": {
+          "token": "Token"
+        }
+      },
+      "prm": {
+        "title": "Choisir le compteur",
+        "description": "Ce token donne accès à plusieurs compteurs. Choisissez celui à ajouter.",
+        "data": {
+          "prm": "PRM"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Token à renouveler",
+        "description": "Le token n'est plus valide. Générez-en un nouveau sur [{conso_url}]({conso_url}), pour le même compteur.",
+        "data": {
+          "token": "Token"
+        }
+      }
+    },
+    "error": {
+      "invalid_token": "Ce token est illisible. Copiez-le en entier depuis {conso_url}.",
+      "invalid_auth": "Conso API refuse ce token. Il est invalide ou expiré.",
+      "ip_blocked": "Conso API a bloqué votre adresse IP. Ne réessayez pas, cela ne sert à rien. Contacter l'auteur de Conso API est inutile, aucun déblocage n'est fait sur demande. Détails : {ip_block_url}",
+      "cannot_connect": "Impossible de joindre Conso API. Réessayez plus tard.",
+      "wrong_prm": "Ce token ne donne pas accès au compteur de cette intégration."
+    },
+    "abort": {
+      "already_configured": "Ce compteur est déjà configuré.",
+      "reauth_successful": "Le token a été mis à jour."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "last_day": {
+        "name": "Consommation du dernier jour"
+      },
+      "last_7_days": {
+        "name": "Consommation sur 7 jours"
+      },
+      "month": {
+        "name": "Consommation du mois"
+      },
+      "previous_month": {
+        "name": "Consommation du mois dernier"
+      },
+      "data_delay": {
+        "name": "Retard des données"
+      },
+      "last_sync": {
+        "name": "Dernière synchronisation"
+      }
+    }
+  },
+  "issues": {
+    "data_delay": {
+      "title": "Données Linky en retard",
+      "description": "Le compteur {prm} n'a pas de données depuis {days} jours. Vérifiez que la collecte de la consommation horaire est activée dans votre compte Enedis."
+    }
+  }
+}

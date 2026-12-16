@@ -1,0 +1,13 @@
+{
+  "domain": "conso_linky",
+  "name": "Conso Linky",
+  "codeowners": ["@baptiste-mnh"],
+  "config_flow": true,
+  "dependencies": ["recorder"],
+  "documentation": "https://github.com/baptiste-mnh/ha-conso-linky",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/baptiste-mnh/ha-conso-linky/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

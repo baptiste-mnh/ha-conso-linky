@@ -1,0 +1,66 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Conso Linky",
+        "description": "Enter the token generated on [{conso_url}]({conso_url}). It contains your PRM number.",
+        "data": {
+          "token": "Token"
+        }
+      },
+      "prm": {
+        "title": "Choose the meter",
+        "description": "This token gives access to several meters. Choose the one to add.",
+        "data": {
+          "prm": "PRM"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Token to renew",
+        "description": "The token is no longer valid. Generate a new one on [{conso_url}]({conso_url}), for the same meter.",
+        "data": {
+          "token": "Token"
+        }
+      }
+    },
+    "error": {
+      "invalid_token": "This token cannot be read. Copy all of it from {conso_url}.",
+      "invalid_auth": "Conso API refuses this token. It is invalid or expired.",
+      "ip_blocked": "Conso API blocked your IP address. Do not retry, it is useless. Contacting the Conso API author is useless too, no unblock is done on request. Details: {ip_block_url}",
+      "cannot_connect": "Cannot reach Conso API. Try again later.",
+      "wrong_prm": "This token does not give access to the meter of this integration."
+    },
+    "abort": {
+      "already_configured": "This meter is already configured.",
+      "reauth_successful": "The token has been updated."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "last_day": {
+        "name": "Last day consumption"
+      },
+      "last_7_days": {
+        "name": "Last 7 days consumption"
+      },
+      "month": {
+        "name": "Month consumption"
+      },
+      "previous_month": {
+        "name": "Previous month consumption"
+      },
+      "data_delay": {
+        "name": "Data delay"
+      },
+      "last_sync": {
+        "name": "Last sync"
+      }
+    }
+  },
+  "issues": {
+    "data_delay": {
+      "title": "Linky data is late",
+      "description": "Meter {prm} has had no data for {days} days. Check that hourly consumption collection is enabled in your Enedis account."
+    }
+  }
+}
